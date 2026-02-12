@@ -1,0 +1,371 @@
+/* Navbar Styles */
+.navbar-container {
+  width: 100%;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  padding: 0.5rem 0;
+  margin-bottom: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.navbar-inner {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+.navbar-logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #2563eb;
+  letter-spacing: 1px;
+  text-decoration: none;
+  margin-right: 2rem;
+}
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+}
+.navbar-links li {
+  display: inline-block;
+}
+.navbar-link {
+  color: #222;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 500;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  transition: background 0.18s, color 0.18s;
+}
+.navbar-link:hover,
+.navbar-links li.active .navbar-link {
+  background: #e6f0ff;
+  color: #2563eb;
+}
+.navbar-links li.active .navbar-link {
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(37,99,235,0.08);
+}
+.navbar-logout, .navbar-login {
+  background: transparent;
+  border: 1px solid rgba(37,99,235,0.12);
+  color: #2563eb;
+  padding: 0.4rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.navbar-logout:hover, .navbar-login:hover{
+  background: #2563eb;
+  color: #fff;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* App background decorative blobs */
+.app-bg {
+  position: relative;
+  overflow: hidden;
+}
+.app-bg::before,
+.app-bg::after {
+  content: '';
+  position: absolute;
+  width: 60vw;
+  height: 60vw;
+  max-width: 900px;
+  max-height: 900px;
+  z-index: 0;
+  filter: blur(80px);
+  opacity: 0.7;
+  pointer-events: none;
+}
+.app-bg::before {
+  background: url('./images/blur1.svg') no-repeat center/cover;
+  left: -15vw;
+  top: -10vw;
+}
+.app-bg::after {
+  background: url('./images/blur2.svg') no-repeat center/cover;
+  right: -20vw;
+  bottom: -15vw;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+/* Doctor List Styles */
+.doctor-list-container {
+  max-width: 800px;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.doctor-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.doctor-list-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;}
+.doctor-list-search {
+  border-radius: 6px;
+  font-size: 1rem;
+  text-align: center;
+}
+.doctor-list-search {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;}
+.navbar-logo {
+  border-radius: 6px;
+  font-size: 1rem;
+}
+ 
+.doctor-list-grid {
+  }
+.doctor-card {
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.08);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: transform 0.18s, box-shadow 0.18s, background 0.18s;
+  background: linear-gradient(180deg, rgba(255,255,255,0.9), rgba(250,250,255,0.85));
+  position: relative;
+  z-index: 1;
+}
+.doctor-card:hover { transform: translateY(-6px); box-shadow: 0 14px 40px rgba(2,6,23,0.12); }
+.navbar-links li.active, .navbar-links li:hover {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 1rem;
+  display: flex;}
+.booked-list-container {
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;}
+.booked-list-title {
+}
+.doctor-card:hover {
+  background: #e6f0ff;
+}
+ 
+.booked-list-empty {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;}
+.booked-list-ul {
+  border: 2px solid #eee;
+}
+ 
+.booked-list-item {
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+.doctor-card-specialization {
+  color: #666;
+  font-size: 0.98rem;
+}
+.doctor-card-img { width:72px; height:72px; border-radius:12px; object-fit:cover; border:1px solid #eee }
+.doctor-card-status-available {
+  color: #16a34a;
+  font-weight: 500;
+}
+.doctor-card-status-unavailable {
+  color: #dc2626;
+  font-weight: 500;
+}
+.doctor-list-empty {
+  grid-column: span 2;
+  text-align: center;
+  color: #bbb;
+}
+
+/* Doctor Profile Styles */
+.doctor-profile-container {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.doctor-profile-back {
+  margin-bottom: 1rem;
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 1rem;
+}
+.doctor-profile-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.doctor-profile-card { z-index: 1 }
+.doctor-profile-img {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #eee;
+  margin-bottom: 1rem;
+}
+.doctor-profile-name {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+.doctor-profile-specialization {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+.doctor-profile-status-available {
+  color: #16a34a;
+  font-weight: 500;
+}
+.doctor-profile-status-unavailable {
+  color: #dc2626;
+  font-weight: 500;
+}
+.doctor-profile-bio {
+  margin-top: 1rem;
+  color: #444;
+  text-align: center;
+}
+.doctor-profile-book-btn {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1.5rem;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.doctor-profile-book-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Book Appointment Styles */
+.book-appointment-container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+.book-appointment-back {
+  margin-bottom: 1rem;
+  color: #2563eb;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 1rem;
+}
+.book-appointment-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 2rem 1rem;
+}
+.book-appointment-card { z-index: 1 }
+.book-appointment-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+.book-appointment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.book-appointment-input {
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+.book-appointment-error {
+  color: #dc2626;
+  font-size: 0.95rem;
+}
+.book-appointment-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.book-appointment-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Login Page Styles */
+.login-page {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg,#f8fafc 0%, #eef2ff 100%);
+  padding: 2rem;
+}
+.login-card {
+  width: 380px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.08);
+  padding: 2rem;
+  text-align: center;
+}
+.login-card { z-index: 2 }
+
+.max-w-md, .max-w-xl { position: relative; z-index: 2 }
+
+.booked-list-container { max-width:900px; margin:2rem auto; padding:1rem }
+.booked-list-ul { list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:0.7rem }
+.booked-list-item { background: #fff; padding:1rem; border-radius:10px; box-shadow:0 6px 18px rgba(2,6,23,0.06) }
+.login-title {
+  font-size: 1.6rem;
+  margin-bottom: 0.25rem;
+}
+.login-sub { color: #6b7280; margin-bottom: 1rem; }
+.login-form { display:flex; flex-direction:column; gap:0.75rem; }
+.login-input { padding:0.6rem; border-radius:8px; border:1px solid #e6e9ef; }
+.login-btn { background:#2563eb; color:#fff; padding:0.6rem; border-radius:8px; border:none; cursor:pointer; }
+.login-btn:hover{ background:#1d4ed8 }
+.login-error { color:#dc2626; font-size:0.92rem }
+.login-note { margin-top:0.75rem; color:#9ca3af; font-size:0.9rem }
+
+/* Minor layout tweaks */
+.min-h-screen { min-height: 100vh; }
