@@ -1,25 +1,98 @@
 [
-  { "id": 1, "name": "Dr. Alice Smith", "specialization": "Cardiologist", "profileImage": "https://randomuser.me/api/portraits/women/44.jpg", "available": true, "bio": "Experienced cardiologist with 10+ years in patient care." },
-  { "id": 2, "name": "Dr. Bob Johnson", "specialization": "Dermatologist", "profileImage": "https://randomuser.me/api/portraits/men/32.jpg", "available": false, "bio": "Specialist in skin care and dermatological treatments." },
-  { "id": 3, "name": "Dr. Carol Lee", "specialization": "Pediatrician", "profileImage": "https://randomuser.me/api/portraits/women/65.jpg", "available": true, "bio": "Caring pediatrician focused on children's health." },
-  { "id": 4, "name": "Dr. David Kim", "specialization": "Orthopedic Surgeon", "profileImage": "https://randomuser.me/api/portraits/men/45.jpg", "available": true, "bio": "Expert in bone and joint surgery." },
-  { "id": 5, "name": "Dr. Emma Watson", "specialization": "Neurologist", "profileImage": "https://randomuser.me/api/portraits/women/46.jpg", "available": false, "bio": "Specialist in nervous system disorders." },
-  { "id": 6, "name": "Dr. Frank Miller", "specialization": "General Physician", "profileImage": "https://randomuser.me/api/portraits/men/47.jpg", "available": true, "bio": "Family doctor with 15 years of experience." },
-  { "id": 7, "name": "Dr. Grace Lee", "specialization": "Gynecologist", "profileImage": "https://randomuser.me/api/portraits/women/47.jpg", "available": true, "bio": "Women's health specialist." },
-  { "id": 8, "name": "Dr. Henry Ford", "specialization": "ENT Specialist", "profileImage": "https://randomuser.me/api/portraits/men/48.jpg", "available": false, "bio": "Ear, nose, and throat expert." },
-  { "id": 9, "name": "Dr. Ivy Green", "specialization": "Ophthalmologist", "profileImage": "https://randomuser.me/api/portraits/women/48.jpg", "available": true, "bio": "Eye care and surgery specialist." },
-  { "id": 10, "name": "Dr. Jack White", "specialization": "Dentist", "profileImage": "https://randomuser.me/api/portraits/men/49.jpg", "available": true, "bio": "Dental surgeon and oral health expert." },
-  { "id": 11, "name": "Dr. Karen Black", "specialization": "Psychiatrist", "profileImage": "https://randomuser.me/api/portraits/women/49.jpg", "available": false, "bio": "Mental health and therapy specialist." },
-  { "id": 12, "name": "Dr. Leo Brown", "specialization": "Urologist", "profileImage": "https://randomuser.me/api/portraits/men/50.jpg", "available": true, "bio": "Urinary tract and male health expert." },
-  { "id": 13, "name": "Dr. Mia Clark", "specialization": "Oncologist", "profileImage": "https://randomuser.me/api/portraits/women/50.jpg", "available": true, "bio": "Cancer diagnosis and treatment specialist." },
-  { "id": 14, "name": "Dr. Noah Davis", "specialization": "Pulmonologist", "profileImage": "https://randomuser.me/api/portraits/men/51.jpg", "available": false, "bio": "Lung and respiratory care expert." },
-  { "id": 15, "name": "Dr. Olivia Evans", "specialization": "Endocrinologist", "profileImage": "https://randomuser.me/api/portraits/women/51.jpg", "available": true, "bio": "Hormone and metabolism specialist." },
-  { "id": 16, "name": "Dr. Paul Harris", "specialization": "Gastroenterologist", "profileImage": "https://randomuser.me/api/portraits/men/52.jpg", "available": true, "bio": "Digestive system expert." },
-  { "id": 17, "name": "Dr. Quinn Jones", "specialization": "Nephrologist", "profileImage": "https://randomuser.me/api/portraits/men/53.jpg", "available": false, "bio": "Kidney care and treatment specialist." },
-  { "id": 18, "name": "Dr. Rachel King", "specialization": "Rheumatologist", "profileImage": "https://randomuser.me/api/portraits/women/52.jpg", "available": true, "bio": "Arthritis and joint care expert." },
-  { "id": 19, "name": "Dr. Steve Lee", "specialization": "Immunologist", "profileImage": "https://randomuser.me/api/portraits/men/54.jpg", "available": true, "bio": "Immune system specialist." },
-  { "id": 20, "name": "Dr. Tina Moore", "specialization": "Hematologist", "profileImage": "https://randomuser.me/api/portraits/women/53.jpg", "available": false, "bio": "Blood disorders and treatment expert." },
-  { "id": 21, "name": "Dr. Uma Patel", "specialization": "Allergist", "profileImage": "https://randomuser.me/api/portraits/women/54.jpg", "available": true, "bio": "Allergy and asthma specialist." },
-  { "id": 22, "name": "Dr. Victor Reed", "specialization": "Pathologist", "profileImage": "https://randomuser.me/api/portraits/men/55.jpg", "available": true, "bio": "Disease diagnosis expert." },
-  { "id": 23, "name": "Dr. Wendy Scott", "specialization": "Plastic Surgeon", "profileImage": "https://randomuser.me/api/portraits/women/55.jpg", "available": true, "bio": "Cosmetic and reconstructive surgery specialist." }
+  {
+    "id": 1,
+    "name": "Dr. Aisha Patel",
+    "specialization": "General Dentist",
+    "profileImage": "https://randomuser.me/api/portraits/women/44.jpg",
+    "available": true,
+    "bio": "Preventive care, fillings, and routine checkups with a gentle approach."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Ben Johnson",
+    "specialization": "Orthodontist",
+    "profileImage": "https://randomuser.me/api/portraits/men/32.jpg",
+    "available": false,
+    "bio": "Braces and aligners focused on bite correction and long-term stability."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Chloe Lee",
+    "specialization": "Pediatric Dentist",
+    "profileImage": "https://randomuser.me/api/portraits/women/65.jpg",
+    "available": true,
+    "bio": "Kid-friendly dentistry for healthy smiles from toddler years through teens."
+  },
+  {
+    "id": 4,
+    "name": "Dr. Daniel Kim",
+    "specialization": "Periodontist",
+    "profileImage": "https://randomuser.me/api/portraits/men/45.jpg",
+    "available": true,
+    "bio": "Gum health specialist helping treat gingivitis, periodontitis, and bone loss."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Emma Watson",
+    "specialization": "Endodontist",
+    "profileImage": "https://randomuser.me/api/portraits/women/46.jpg",
+    "available": false,
+    "bio": "Root canal therapy and tooth pain management using modern imaging."
+  },
+  {
+    "id": 6,
+    "name": "Dr. Frank Miller",
+    "specialization": "Prosthodontist",
+    "profileImage": "https://randomuser.me/api/portraits/men/47.jpg",
+    "available": true,
+    "bio": "Crowns, bridges, veneers, and dentures designed for function and aesthetics."
+  },
+  {
+    "id": 7,
+    "name": "Dr. Grace Lee",
+    "specialization": "Oral & Maxillofacial Surgeon",
+    "profileImage": "https://randomuser.me/api/portraits/women/47.jpg",
+    "available": true,
+    "bio": "Wisdom teeth extractions, implants, and oral surgery consultations."
+  },
+  {
+    "id": 8,
+    "name": "Dr. Henry Ford",
+    "specialization": "Cosmetic Dentist",
+    "profileImage": "https://randomuser.me/api/portraits/men/48.jpg",
+    "available": false,
+    "bio": "Smile makeovers including whitening, bonding, and cosmetic restorations."
+  },
+  {
+    "id": 9,
+    "name": "Dr. Ivy Green",
+    "specialization": "Dental Hygienist",
+    "profileImage": "https://randomuser.me/api/portraits/women/48.jpg",
+    "available": true,
+    "bio": "Professional cleanings and oral hygiene coaching tailored to your needs."
+  },
+  {
+    "id": 10,
+    "name": "Dr. Jack White",
+    "specialization": "Implant Dentist",
+    "profileImage": "https://randomuser.me/api/portraits/men/49.jpg",
+    "available": true,
+    "bio": "Dental implant planning and restoration to confidently restore your bite."
+  },
+  {
+    "id": 11,
+    "name": "Dr. Karen Black",
+    "specialization": "Restorative Dentist",
+    "profileImage": "https://randomuser.me/api/portraits/women/49.jpg",
+    "available": false,
+    "bio": "Repairing damaged teeth with conservative, long-lasting restorations."
+  },
+  {
+    "id": 12,
+    "name": "Dr. Leo Brown",
+    "specialization": "Oral Medicine",
+    "profileImage": "https://randomuser.me/api/portraits/men/50.jpg",
+    "available": true,
+    "bio": "Diagnosis and management of oral lesions, dry mouth, and chronic pain."
+  }
 ]

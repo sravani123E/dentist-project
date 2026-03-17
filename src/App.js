@@ -116,10 +116,10 @@ function App() {
           {page === "about" && (
             <div className="max-w-xl mx-auto p-8 bg-white rounded shadow mt-10 text-left">
               <h2 className="text-2xl font-bold mb-4">About HealthCare</h2>
-              <p className="mb-4">HealthCare is a lightweight appointment booking demo focused on making it fast and simple for patients to find and book time with qualified doctors. It demonstrates a small, accessible UI that could be extended into a production workflow.</p>
+              <p className="mb-4">HealthCare is a lightweight appointment booking demo focused on making it fast and simple for patients to find and book time with qualified dentists. It demonstrates a small, accessible UI that could be extended into a production workflow.</p>
               <h3 className="font-semibold">What this app provides</h3>
               <ul style={{marginTop:8, marginBottom:12}}>
-                <li>Searchable doctor directory with profiles</li>
+                <li>Searchable dentist directory with profiles</li>
                 <li>Simple booking flow with client-side validation</li>
                 <li>Local persistence of booked appointments</li>
                 <li>Responsive, accessible UI with modern visual design</li>

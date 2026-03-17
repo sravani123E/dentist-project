@@ -17,7 +17,7 @@ const DoctorList = ({ onSelectDoctor }) => {
 
   return (
     <div className="doctor-list-container">
-      <h1 className="doctor-list-title">Find a Doctor</h1>
+      <h1 className="doctor-list-title">Find a Dentist</h1>
       <input
         className="doctor-list-search"
         type="text"
@@ -47,7 +47,7 @@ const DoctorList = ({ onSelectDoctor }) => {
           </div>
         ))}
         {filtered.length === 0 && (
-          <div className="doctor-list-empty">No doctors found.</div>
+          <div className="doctor-list-empty">No dentists found.</div>
         )}
       </div>
     </div>

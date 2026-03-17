@@ -4,7 +4,7 @@ const DoctorProfile = ({ doctor, onBack, onBook }) => {
   if (!doctor) return null;
   return (
     <div className="doctor-profile-container">
-      <button className="doctor-profile-back" onClick={onBack}>&larr; Back to list</button>
+      <button className="doctor-profile-back" onClick={onBack}>&larr; Back to dentists</button>
       <div className="doctor-profile-card">
         <img
           src={doctor.profileImage}
